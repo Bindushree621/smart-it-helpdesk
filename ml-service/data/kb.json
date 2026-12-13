@@ -1,0 +1,14 @@
+[
+ {"category":"Network","problem":"wifi not connecting or keeps dropping","solution":"Forget the network, reconnect with your domain credentials, and run 'ipconfig /release' then '/renew'. If it persists, note the access point name and location."},
+ {"category":"Network","problem":"internet slow or website not loading dns","solution":"Run 'ipconfig /flushdns', try another browser, and test on a wired connection to see if the problem is the Wi-Fi."},
+ {"category":"Network","problem":"cannot access shared drive network folder","solution":"Confirm you are on the corporate network or VPN, then remap the drive with 'net use'. Check that your account is in the right access group."},
+ {"category":"Network","problem":"vpn connected but cannot reach internal servers","solution":"Disconnect and reconnect the VPN, make sure split tunnelling is off, and verify the server name resolves."},
+ {"category":"Hardware","problem":"laptop not turning on no power","solution":"Hold the power button for 30 seconds with the charger unplugged, then try a different charger and outlet."},
+ {"category":"Hardware","problem":"screen flickering or monitor no signal","solution":"Reseat the display cable, try another port or monitor, and update the graphics driver."},
+ {"category":"Hardware","problem":"printer jam or blank pages","solution":"Open the tray and remove the jammed paper gently, then run the printer's cleaning cycle and reprint."},
+ {"category":"Hardware","problem":"laptop overheating loud fan battery drain","solution":"Use the laptop on a hard surface, close heavy apps, and check Task Manager. Raise a request for fan cleaning if it continues."},
+ {"category":"Software","problem":"outlook or office crashing not opening","solution":"Start the app in safe mode, disable add-ins, then run Quick Repair from Settings > Apps."},
+ {"category":"Software","problem":"vpn client login error","solution":"Check your password has not expired, reinstall the VPN client, and confirm the time and date on your PC are correct."},
+ {"category":"Software","problem":"password reset account locked","solution":"Use the self-service reset portal. If the account stays locked after 15 minutes, an agent can unlock it."},
+ {"category":"Software","problem":"install software permission denied license","solution":"Software installs need approval. Name the application and version in your ticket and your manager will be asked to approve."}
+]
