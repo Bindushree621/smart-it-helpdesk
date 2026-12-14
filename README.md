@@ -10,6 +10,12 @@ server/      Node + Express + MongoDB API
 ml-service/  Python FastAPI (classification, priority, suggested solutions)
 ```
 
+## Screenshots
+
+![Employee view](screenshots/employee.png)
+![Ticket with suggested fixes](screenshots/ticket.png)
+![Admin stats](screenshots/admin.png)
+
 ## Run (3 terminals; MongoDB must be running)
 
 ```bash
