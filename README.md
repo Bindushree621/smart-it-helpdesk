@@ -11,10 +11,12 @@ ml-service/  Python FastAPI (classification, priority, suggested solutions)
 ```
 
 ## Screenshots
-
 ![Employee view](screenshots/employee.png)
-![Ticket with suggested fixes](screenshots/ticket.png)
+![Tickets with suggested fixes](screenshots/tickets.png)
+![Ticket assigned to an agent](screenshots/ticket-assign.png)
+![Agent view](screenshots/agent.png)
 ![Admin stats](screenshots/admin.png)
+
 
 ## Run (3 terminals; MongoDB must be running)
 
